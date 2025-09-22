@@ -1,4 +1,14 @@
+# Ignorar entorno virtual
 venv/
+
+# Ignorar archivos temporales de Python
 __pycache__/
-*.pkl
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar notebooks temporales
 *.ipynb_checkpoints
+
+# Ignorar artefactos de modelos pesados
+*.pkl
